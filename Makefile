@@ -1,0 +1,5 @@
+dev:
+	uv run uvicorn main:app
+
+inngest:
+	npx inngest-cli@latest dev -u http://127.0.0.1:8000/api/inngest --no-discovery
